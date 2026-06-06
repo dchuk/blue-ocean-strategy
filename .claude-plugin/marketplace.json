@@ -1,0 +1,26 @@
+{
+  "name": "blue-ocean-strategy",
+  "owner": {
+    "name": "franklin"
+  },
+  "metadata": {
+    "description": "A reference and advisory plugin distilling Blue Ocean Strategy's framework for creating uncontested market space \u2014 value innovation, the strategic sequence, noncustomer tiers, and fair-process execution."
+  },
+  "plugins": [
+    {
+      "name": "blue-ocean-strategy",
+      "source": "./blue-ocean-strategy",
+      "version": "0.1.0",
+      "description": "A reference and advisory plugin distilling Blue Ocean Strategy's framework for creating uncontested market space \u2014 value innovation, the strategic sequence, noncustomer tiers, and fair-process execution.",
+      "tags": [
+        "blue-ocean-strategy",
+        "value-innovation",
+        "strategy",
+        "market-creation",
+        "strategic-sequence",
+        "noncustomers",
+        "fair-process"
+      ]
+    }
+  ]
+}
